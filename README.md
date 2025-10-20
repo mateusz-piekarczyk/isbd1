@@ -1,0 +1,1 @@
+Zmieniłem funkcję CRC64 na sumowanie zapalonych bitów jak było powiedziane na labach. Funkcja licząca to trochę bottleneckowała program, więc używam __builtin_popcount, tak więc trzeba kompilować gcc (działa w ten sposób ponad 2 razy szybciej). 
